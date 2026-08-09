@@ -1,0 +1,13 @@
+{
+  "event_id": "evt_spotlight_ends_early",
+  "name": "Spotlight Hour: Magikarp",
+  "event_type": "spotlight_hour",
+  "start_time": "2026-04-01T18:00:00-07:00",
+  "end_time": "2026-04-01T17:00:00-07:00",
+  "activation_mode": "local_time",
+  "regions": ["all"],
+  "bonuses": [ { "type": "catch_stardust", "multiplier": 2 } ],
+  "featured_species": [ { "species_id": "magikarp", "shiny_available": true } ],
+  "spawn_pool": ["magikarp"],
+  "min_client_version": "0.301.0"
+}

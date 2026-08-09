@@ -1,0 +1,63 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "LiveEventSpec",
+  "description": "Reconstructed from publicly documented live-event behavior. No proprietary formats referenced.",
+  "type": "object",
+  "required": ["event_id", "name", "event_type", "start_time", "end_time", "activation_mode", "bonuses", "featured_species", "min_client_version"],
+  "additionalProperties": false,
+  "properties": {
+    "event_id": { "type": "string", "pattern": "^evt_[a-z0-9_]+$" },
+    "name": { "type": "string", "minLength": 1 },
+    "event_type": {
+      "type": "string",
+      "enum": ["community_day", "spotlight_hour", "raid_hour", "go_fest", "seasonal", "research_day"]
+    },
+    "start_time": { "type": "string", "format": "date-time" },
+    "end_time": { "type": "string", "format": "date-time" },
+    "activation_mode": {
+      "type": "string",
+      "enum": ["local_time", "global_utc"],
+      "description": "local_time = event begins at the same wall-clock time in each region; global_utc = one simultaneous worldwide moment"
+    },
+    "regions": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "IANA-style region tags, or ['all']"
+    },
+    "bonuses": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["type", "multiplier"],
+        "additionalProperties": false,
+        "properties": {
+          "type": {
+            "type": "string",
+            "enum": ["catch_xp", "catch_candy", "catch_stardust", "lure_duration", "incense_duration", "egg_hatch_distance"]
+          },
+          "multiplier": { "type": "number", "minimum": 0 },
+          "bonus_start": { "type": "string", "format": "date-time" },
+          "bonus_end": { "type": "string", "format": "date-time" }
+        }
+      }
+    },
+    "featured_species": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["species_id", "shiny_available"],
+        "additionalProperties": false,
+        "properties": {
+          "species_id": { "type": "string" },
+          "shiny_available": { "type": "boolean" }
+        }
+      }
+    },
+    "spawn_pool": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "species_ids eligible to spawn during the event"
+    },
+    "min_client_version": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$" }
+  }
+}

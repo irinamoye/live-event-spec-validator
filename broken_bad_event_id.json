@@ -1,0 +1,13 @@
+{
+  "event_id": "Community Day 42",
+  "name": "Community Day: Charmander",
+  "event_type": "community_day",
+  "start_time": "2026-09-19T14:00:00-07:00",
+  "end_time": "2026-09-19T17:00:00-07:00",
+  "activation_mode": "local_time",
+  "regions": ["all"],
+  "bonuses": [ { "type": "catch_candy", "multiplier": 3 } ],
+  "featured_species": [ { "species_id": "charmander", "shiny_available": true } ],
+  "spawn_pool": ["charmander"],
+  "min_client_version": "0.301.0"
+}

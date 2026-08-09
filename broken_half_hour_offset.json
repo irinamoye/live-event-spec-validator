@@ -1,0 +1,13 @@
+{
+  "event_id": "evt_half_hour_offset",
+  "name": "Community Day: Dratini (IN)",
+  "event_type": "community_day",
+  "start_time": "2026-11-14T14:00:00+05:30",
+  "end_time": "2026-11-14T17:00:00+05:30",
+  "activation_mode": "local_time",
+  "regions": ["Asia/Kolkata", "Asia/Kathmandu"],
+  "bonuses": [ { "type": "catch_candy", "multiplier": 3 } ],
+  "featured_species": [ { "species_id": "dratini", "shiny_available": true } ],
+  "spawn_pool": ["dratini"],
+  "min_client_version": "0.301.0"
+}

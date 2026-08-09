@@ -1,0 +1,13 @@
+{
+  "event_id": "evt_missing_spawn",
+  "name": "Community Day: Larvitar",
+  "event_type": "community_day",
+  "start_time": "2026-06-06T14:00:00-07:00",
+  "end_time": "2026-06-06T17:00:00-07:00",
+  "activation_mode": "local_time",
+  "regions": ["all"],
+  "bonuses": [ { "type": "catch_candy", "multiplier": 3 } ],
+  "featured_species": [ { "species_id": "larvitar", "shiny_available": true } ],
+  "spawn_pool": ["pidgey", "rattata"],
+  "min_client_version": "0.301.0"
+}

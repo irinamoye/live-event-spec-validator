@@ -1,0 +1,13 @@
+{
+  "event_id": "evt_multiplier_is_text",
+  "name": "Spotlight Hour: Gastly",
+  "event_type": "spotlight_hour",
+  "start_time": "2026-08-05T18:00:00-07:00",
+  "end_time": "2026-08-05T19:00:00-07:00",
+  "activation_mode": "local_time",
+  "regions": ["all"],
+  "bonuses": [ { "type": "catch_xp", "multiplier": "double" } ],
+  "featured_species": [ { "species_id": "gastly", "shiny_available": true } ],
+  "spawn_pool": ["gastly"],
+  "min_client_version": "0.301.0"
+}

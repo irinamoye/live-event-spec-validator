@@ -1,0 +1,9 @@
+{
+  "event_id": "evt_community_day_bulbasaur",
+  "participants": 4200000,
+  "baseline_participants": 3100000,
+  "started_count": 4200000,
+  "completed_count": 2940000,
+  "error_count": 18500,
+  "p1_incidents": 0
+}

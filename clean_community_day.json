@@ -1,0 +1,19 @@
+{
+  "event_id": "evt_community_day_bulbasaur",
+  "name": "Community Day: Bulbasaur",
+  "event_type": "community_day",
+  "start_time": "2026-03-14T14:00:00-07:00",
+  "end_time": "2026-03-14T17:00:00-07:00",
+  "activation_mode": "local_time",
+  "regions": ["all"],
+  "bonuses": [
+    { "type": "catch_xp", "multiplier": 3 },
+    { "type": "catch_candy", "multiplier": 3 },
+    { "type": "lure_duration", "multiplier": 3 }
+  ],
+  "featured_species": [
+    { "species_id": "bulbasaur", "shiny_available": true }
+  ],
+  "spawn_pool": ["bulbasaur"],
+  "min_client_version": "0.301.0"
+}

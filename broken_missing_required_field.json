@@ -1,0 +1,11 @@
+{
+  "event_id": "evt_no_activation_mode",
+  "name": "Raid Hour: Rayquaza",
+  "event_type": "raid_hour",
+  "start_time": "2026-07-01T18:00:00-07:00",
+  "end_time": "2026-07-01T19:00:00-07:00",
+  "regions": ["all"],
+  "bonuses": [],
+  "featured_species": [ { "species_id": "rayquaza", "shiny_available": true } ],
+  "min_client_version": "0.301.0"
+}

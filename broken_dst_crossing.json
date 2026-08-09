@@ -1,0 +1,13 @@
+{
+  "event_id": "evt_dst_crossing",
+  "name": "Seasonal: Spring into Spring",
+  "event_type": "seasonal",
+  "start_time": "2026-03-07T10:00:00-08:00",
+  "end_time": "2026-03-12T20:00:00-07:00",
+  "activation_mode": "local_time",
+  "regions": ["all"],
+  "bonuses": [ { "type": "egg_hatch_distance", "multiplier": 0.5 } ],
+  "featured_species": [ { "species_id": "buneary", "shiny_available": true } ],
+  "spawn_pool": ["buneary", "chansey"],
+  "min_client_version": "0.301.0"
+}

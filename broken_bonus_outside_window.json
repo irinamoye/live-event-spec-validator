@@ -1,0 +1,15 @@
+{
+  "event_id": "evt_bonus_overruns",
+  "name": "Research Day: Timburr",
+  "event_type": "research_day",
+  "start_time": "2026-05-10T11:00:00-07:00",
+  "end_time": "2026-05-10T14:00:00-07:00",
+  "activation_mode": "local_time",
+  "regions": ["all"],
+  "bonuses": [
+    { "type": "catch_candy", "multiplier": 2, "bonus_start": "2026-05-10T11:00:00-07:00", "bonus_end": "2026-05-10T16:00:00-07:00" }
+  ],
+  "featured_species": [ { "species_id": "timburr", "shiny_available": true } ],
+  "spawn_pool": ["timburr"],
+  "min_client_version": "0.301.0"
+}

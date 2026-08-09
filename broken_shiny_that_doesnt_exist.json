@@ -1,0 +1,13 @@
+{
+  "event_id": "evt_shiny_that_doesnt_exist",
+  "name": "Spotlight Hour: Kricketot",
+  "event_type": "spotlight_hour",
+  "start_time": "2026-10-07T18:00:00-07:00",
+  "end_time": "2026-10-07T19:00:00-07:00",
+  "activation_mode": "local_time",
+  "regions": ["all"],
+  "bonuses": [ { "type": "catch_stardust", "multiplier": 2 } ],
+  "featured_species": [ { "species_id": "kricketot", "shiny_available": true } ],
+  "spawn_pool": ["kricketot"],
+  "min_client_version": "0.301.0"
+}

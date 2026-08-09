@@ -1,0 +1,11 @@
+{
+  "_note": "Illustrative shiny-availability lookup reconstructed from publicly documented shiny releases. Non-exhaustive: only species with a known status are listed. In production this table would be generated from the game's own published release data and updated as new shinies release. Species not present are treated as 'unverifiable' and are not flagged, to keep this check free of false positives.",
+  "shiny_available": {
+    "bulbasaur": true,
+    "gible": true,
+    "swinub": true,
+    "dratini": true,
+    "magikarp": true,
+    "kricketot": false
+  }
+}
